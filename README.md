@@ -1,6 +1,6 @@
 # Talent Acquisition Analytics Dashboard
 
-An end-to-end recruitment analytics project developed using **Microsoft Excel, SQL, and Power BI** to analyse candidate selection, hiring-stage drop-offs, rejection reasons, recruitment strategies, and candidate performance.
+A recruitment process monitoring project developed using **Microsoft Excel, SQL, and Power BI** to analyse candidate selection, hiring-stage drop-offs, rejection reasons, recruitment strategies, and candidate performance.
 
 ## Project Summary
 
@@ -248,26 +248,13 @@ Talent-Acquisition-Analytics-Dashboard/
 
 ## Skills Demonstrated
 
-- Recruitment Analytics
-- Talent Acquisition Analytics
-- SQL Data Analysis
-- Microsoft Excel
-- Power BI
-- Data Cleaning
-- Data Validation
-- Data Aggregation
-- KPI Calculation
-- Candidate Segmentation
-- Hiring-Stage Analysis
-- Rejection-Reason Analysis
-- Recruitment-Strategy Analysis
-- Dashboard Development
-- Data Visualisation
-- Business Insight Generation
-- Business Recommendation Development
+- Process Monitoring and Bottleneck Identification
+- KPI Reporting and MIS Dashboards (Power BI)
+- Hiring-Stage and Rejection-Reason Analysis
+- SQL (Querying, Aggregation, KPI Calculation)
+- Advanced Excel (Data Cleaning, Validation)
+- Data Documentation and Business Recommendations
 
 ## Project Outcome
 
-This project demonstrates how recruitment data can be transformed into a structured hiring-performance dashboard. It enables users to monitor recruitment KPIs, examine candidate drop-offs, understand rejection patterns, compare recruitment strategies, and evaluate candidate-performance indicators.
-
-The dashboard supports more informed and data-driven recruitment decisions while highlighting areas where the hiring process may require further investigation.
+This project turns recruitment data into a process-monitoring dashboard for HR and operations teams. It shows where candidates drop out of the hiring process, which rejection reasons occur most often and how recruitment strategies compare, so teams can fix bottlenecks in screening and assessment.
